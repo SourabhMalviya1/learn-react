@@ -1,0 +1,28 @@
+{
+  "name": "learn-js",
+  "version": "1.0.0",
+  "description": "this is first react npm project",
+  "license": "ISC",
+  "author": "sourabh",
+  "type": "commonjs",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html",
+    "test": "jest"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.0",
+    "autoprefixer": "^10.5.0",
+    "parcel": "^2.16.4",
+    "postcss": "^8.5.14",
+    "tailwindcss": "^3.4.3"
+  },
+  "dependencies": {
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "react-router-dom": "^7.14.2"
+  },
+  "@parcel/resolver-default": {
+    "packageExports": true
+  }
+}
